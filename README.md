@@ -23,11 +23,9 @@ The project includes model training, evaluation across multiple episodes, result
 | No learned strategy | Autonomous control |
 | Unstable behavior | Learned landing behavior |
 
-### Random Policy (Baseline)
-![Random Policy](assets/demos/random_policy.gif)
-
-### Trained PPO Agent
-![Trained PPO Agent](assets/demos/trained_ppo.gif)
+| Random Policy (Baseline) | Trained PPO Agent |
+|---|---|
+| <img src="assets/demos/random_policy.gif" width="380"> | <img src="assets/demos/trained_ppo.gif" width="380"> |
 
 ## Features
 
@@ -97,10 +95,16 @@ These thresholds are project-defined evaluation criteria.
 The evaluation shows that the agent achieves two-leg contact in most episodes and lands within the wider center tolerance in 85% of recorded episodes, while some episodes still demonstrate off-center landings.
 
 ### Performance Visualizations
+### Performance Visualizations
 
-![Evaluation Rewards](results/evaluation_rewards.png)
-![Reward Distribution](results/reward_distribution.png)
-![Landing Distribution](results/landing_distribution.png)
+<p align="center">
+  <img src="results/evaluation_rewards.png" width="350">
+  <img src="results/landing_distribution.png" width="350">
+</p>
+
+<p align="center">
+  <img src="results/reward_distribution.png" width="350">
+</p>
 
 ## Technologies
 
