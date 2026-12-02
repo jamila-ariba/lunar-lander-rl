@@ -23,7 +23,7 @@ The project includes model training, evaluation across multiple episodes, result
 | No learned strategy | Autonomous control |
 | Unstable behavior | Learned landing behavior |
 
-| Random Policy (Baseline) | Trained PPO Agent |
+| Random Policy (Baseline) | Trained Agent |
 |---|---|
 | <img src="assets/demos/random_policy.gif" width="380"> | <img src="assets/demos/trained_ppo.gif" width="380"> |
 
