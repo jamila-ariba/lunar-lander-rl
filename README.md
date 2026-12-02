@@ -186,14 +186,14 @@ Model checkpoints are stored in the `models/` directory. Training scripts suppor
 
 ## Future Improvements
 
-- Improve center landing consistency
-- Reduce off-center and failed landing episodes
-- Compare reward shaping strategies quantitatively
-- Evaluate models on identical random seeds
-- Analyze landing trajectories, not just touchdown states
-- Experiment with curriculum learning
-- Compare PPO with other RL algorithms
-- Explore domain randomization for more robust policies
+- Compare standard PPO with different reward-shaping strategies.
+- Extend evaluation across 100+ episodes and multiple seeds.
+- Improve landing precision and consistency.
+- Analyze landing trajectories and fuel consumption.
+- Test robustness under different initial conditions and disturbances.
+- Investigate reward hacking and reward function design.
+- Explore curriculum learning and domain randomization.
+- Compare PPO with other RL algorithms, such as SAC.
 
 ## Author
 
